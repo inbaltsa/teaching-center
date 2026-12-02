@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>חדש בהוראה | נובמבר 2026</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #eee4cb;
+        color: #302c23;
+        font-family: Arial, sans-serif;
+        line-height: 1.65;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23846a40' opacity='.13' filter='url(%23n)' d='M0 0h180v180H0z'/%3E%3C/svg%3E");
+      }
+      header,
+      main,
+      footer {
+        max-width: 1080px;
+        margin: auto;
+        padding: 24px 36px;
+      }
+      header {
+        padding-top: 35px;
+      }
+      header > div {
+        border-top: 5px solid;
+        border-bottom: 5px solid;
+        padding: 12px 0 26px;
+        position: relative;
+        overflow: hidden;
+      }
+      header small {
+        display: block;
+        border-bottom: 1px solid;
+        padding: 0 0 12px;
+        font-weight: bold;
+        font-size: 14px;
+      }
+      h1 {
+        font-size: clamp(60px, 12vw, 142px);
+        font-weight: 900;
+        letter-spacing: -0.075em;
+        line-height: 1;
+        margin: 24px 0 12px;
+        color: #9e422a;
+        position: relative;
+        z-index: 1;
+      }
+      header p {
+        font-size: 22px;
+        font-weight: bold;
+        margin: 0 0 18px;
+        position: relative;
+        z-index: 1;
+      }
+      header span {
+        display: inline-block;
+        background: #302c23;
+        color: #f6ecd5;
+        padding: 4px 14px;
+        transform: none;
+      }
+      main {
+        padding-top: 0;
+      }
+      input,
+      button {
+        font: inherit;
+        color: inherit;
+        border: 1px solid #302c23;
+        background: transparent;
+        padding: 8px 14px;
+        border-radius: 0;
+      }
+      input {
+        width: 100%;
+        background: #f7eedb;
+      }
+      button {
+        cursor: pointer;
+        font-weight: bold;
+      }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin: 12px 0;
+        border-bottom: 2px solid;
+        padding-bottom: 12px;
+      }
+      button[aria-pressed="true"] {
+        background: #4c5739;
+        color: #fff7e4;
+      }
+      #count {
+        font-size: 13px;
+        margin: 8px 0;
+      }
+      section {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+        counter-reset: story;
+      }
+      article {
+        counter-increment: story;
+        border: 2px solid #302c23;
+        background: #f4ead2;
+        box-shadow: 5px 5px 0 #302c23;
+        display: flex;
+        flex-direction: column;
+        transition: transform 0.18s;
+      }
+      article:hover {
+        border-color: #873b26;
+      }
+      .art {
+        height: 185px;
+        background: #455b50;
+        color: #f4d992;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 84px;
+        font-weight: 900;
+        position: relative;
+        overflow: hidden;
+        border-bottom: 2px solid #302c23;
+        letter-spacing: -5px;
+        text-shadow: 3px 3px #302c23;
+      }
+      .art:before {
+        content: "0" counter(story);
+        position: absolute;
+        right: 12px;
+        top: 8px;
+        font-size: 18px;
+        letter-spacing: 0;
+        text-shadow: none;
+        border: 1px solid currentColor;
+        padding: 0 7px;
+      }
+      .art.orange {
+        background: #a3482d;
+        color: #f5d58c;
+      }
+      .art.purple {
+        background: #c59b3e;
+        color: #342e25;
+      }
+      .art.green {
+        background: #53603b;
+        color: #f6e5b6;
+      }
+      .content {
+        padding: 22px;
+        flex: 1;
+      }
+      h2 {
+        font-size: clamp(25px, 3.4vw, 38px);
+        line-height: 1.15;
+        margin: 9px 0 14px;
+        letter-spacing: -0.045em;
+      }
+      small.tag {
+        font-weight: bold;
+        color: #873b26;
+        border-bottom: 1px solid;
+        padding-bottom: 3px;
+      }
+      a,
+      summary {
+        color: #77351f;
+        font-weight: bold;
+      }
+      summary {
+        cursor: pointer;
+      }
+      details {
+        border-top: 1px dashed #85765c;
+        border-bottom: 1px dashed #85765c;
+        padding: 10px 0;
+        margin: 12px 0;
+      }
+      a.action {
+        display: inline-block;
+        background: #302c23;
+        color: #fff1d2;
+        text-decoration: none;
+        padding: 8px 14px;
+        border: 1px solid #302c23;
+        box-shadow: 3px 3px 0 #b78e40;
+      }
+      a.action:hover {
+        background: #873b26;
+      }
+      footer {
+        margin-top: 20px;
+        border-top: 3px double #302c23;
+      }
+      button:focus-visible,
+      a:focus-visible,
+      summary:focus-visible,
+      input:focus-visible {
+        outline: 3px solid #9e422a;
+        outline-offset: 3px;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      body.large main {
+        font-size: 1.2rem;
+      }
+      body.contrast {
+        background: #fff;
+        color: #000;
+      }
+      body.contrast article {
+        background: #fff;
+        border-color: #000;
+      }
+      body.contrast a,
+      body.contrast summary {
+        color: #000;
+      }
+      body.contrast a.action {
+        color: #fff;
+      }
+      @media (max-width: 650px) {
+        header,
+        main,
+        footer {
+          padding: 18px;
+        }
+        section {
+          grid-template-columns: 1fr;
+        }
+        header p {
+          font-size: 17px;
+        }
+        .art {
+          height: 145px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          transition: none !important;
+        }
+      }
+
+      section {
+        align-items: stretch;
+        grid-auto-rows: 1fr;
+      }
+      .content {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .content a.action {
+        margin-top: auto;
+        min-height: 48px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        width: 100%;
+      }
+      .content > a.action + p {
+        margin: 8px 0 0;
+      }
+      .content:has(> a.action + p) > a.action + p {
+        position: absolute;
+        bottom: 0;
+        right: 22px;
+        left: 22px;
+      }
+      .content {
+        position: relative;
+        padding-bottom: 52px;
+      }
+      .content > a.action {
+        flex-shrink: 0;
+      }
+      .art {
+        flex-shrink: 0;
+      }
+      @media (max-width: 650px) {
+        section {
+          grid-auto-rows: auto;
+        }
+      }
+
+      /* Shared grid tracks keep every corresponding element aligned. */
+      section {
+        grid-auto-rows: auto;
+        align-items: stretch;
+        row-gap: 0;
+        column-gap: 24px;
+      }
+      article {
+        display: grid;
+        grid-row: span 7;
+        grid-template-rows: subgrid;
+        row-gap: 0;
+        margin-bottom: 24px;
+        min-width: 0;
+      }
+      .art {
+        grid-row: 1;
+        height: 185px;
+      }
+      .content {
+        display: grid;
+        grid-row: 2 / span 6;
+        grid-template-rows: subgrid;
+        row-gap: 0;
+        padding: 22px;
+        position: static;
+        min-width: 0;
+      }
+      .content > .tag {
+        grid-row: 1;
+        align-self: start;
+      }
+      .content > h2 {
+        grid-row: 2;
+        margin: 9px 0 14px;
+      }
+      .content > p:first-of-type {
+        grid-row: 3;
+        margin: 0 0 12px;
+      }
+      .content > details {
+        grid-row: 4;
+        margin: 0 0 12px;
+        align-self: stretch;
+        padding: 10px 0;
+      }
+      .content > a.action {
+        grid-row: 5;
+        margin: 0;
+        min-height: 48px;
+        align-self: stretch;
+      }
+      .content:has(> a.action + p) > a.action + p {
+        grid-row: 6;
+        position: static;
+        margin: 8px 0 0;
+      }
+      @media (max-width: 650px) {
+        section {
+          grid-template-columns: 1fr;
+        }
+        .art {
+          height: 145px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div>
+        <small
+          >אוניברסיטת בן־גוריון בנגב · היחידה לקידום איכות ההוראה והלמידה</small
+        >
+        <h1>חדש בהוראה</h1>
+        <p>כלים, רעיונות והזדמנויות לסגל האקדמי</p>
+        <span>נובמבר 2026 · תשפ״ז</span>
+      </div>
+    </header>
+    <main>
+      <input
+        id="search"
+        type="search"
+        placeholder="חיפוש בניוזלטר..."
+        aria-label="חיפוש בניוזלטר"
+      />
+      <nav aria-label="סינון נושאים">
+        <button data-filter="all" aria-pressed="true">הכול</button
+        ><button data-filter="workshop" aria-pressed="false">סדנאות</button
+        ><button data-filter="ai" aria-pressed="false">בינה מלאכותית</button
+        ><button data-filter="digital" aria-pressed="false">
+          כלים דיגיטליים</button
+        ><button data-filter="studio" aria-pressed="false">אולפן</button>
+      </nav>
+      <p id="count" aria-live="polite"></p>
+      <section>
+        <article data-cat="workshop">
+          <div class="art orange" aria-hidden="true">✳</div>
+          <div class="content">
+            <small class="tag">התפתחות מקצועית</small>
+            <h2>סדנאות העשרה תשפ״ז</h2>
+            <p>
+              מגוון מפגשי העשרה לסגל האקדמי לאורך שנת הלימודים, בנושאים עכשוויים
+              בהוראה ובלמידה.
+            </p>
+            <details>
+              <summary>מידע על הסדנאות</summary>
+              <p>פרטי הסדנאות וההרשמה מופיעים בניוזלטר המקורי.</p>
+            </details>
+            <a
+              class="action"
+              href="https://members.smoove.io/view.ashx?message=h55801832O97034088O249303O97065327&amp;r=1009"
+              target="_blank"
+              rel="noopener"
+              >לפרטי ההרשמה בניוזלטר המקורי ↗</a
+            >
+          </div>
+        </article>
+        <article data-cat="ai">
+          <div class="art purple" aria-hidden="true">AI</div>
+          <div class="content">
+            <small class="tag">הערכה ולמידה</small>
+            <h2>לבדוק עבודות שאיש לא כתב</h2>
+            <p>
+              מפגש בהנחיית ד״ר איתי פולק על התאמת ההערכה האקדמית לעידן הבינה
+              המלאכותית.
+            </p>
+            <details>
+              <summary>מה היה במפגש?</summary>
+              <p>
+                דיון במטלות כתיבה, במגבלותיהן ובחלופות שמאפשרות להעריך את הידע
+                והמיומנויות של הסטודנטים.
+              </p>
+            </details>
+            <a
+              class="action"
+              href="https://moodle.bgu.ac.il/moodle/mod/videostream/view.php?id=3447252"
+              target="_blank"
+              rel="noopener"
+              >לצפייה בהקלטה ↗</a
+            >
+            <p><small>הצפייה מחייבת כניסה למודל.</small></p>
+          </div>
+        </article>
+        <article data-cat="digital">
+          <div class="art green" aria-hidden="true">▥ ✦</div>
+          <div class="content">
+            <small class="tag">כלים דיגיטליים</small>
+            <h2>Wooclap – מעורבות בשיעור</h2>
+            <p>
+              הפעלת סקרים, שאלות ובחנים לשילוב הסטודנטים בתהליך הלמידה בכיתה
+              ובמרחב המקוון.
+            </p>
+            <details>
+              <summary>מה היתרונות ואיך מתחילים?</summary>
+              <p>
+                הכלי מתחבר למודל ומאפשר יצירת פעילויות, העברת ציונים ורישום
+                נוכחות. יש להירשם באמצעות כתובת הדוא״ל האוניברסיטאית המוגדרת
+                במודל.
+              </p>
+              <a
+                href="https://app.wooclap.com/auth/login?redirectTo=/home"
+                target="_blank"
+                rel="noopener"
+                >להרשמה וכניסה</a
+              >
+              ·
+              <a
+                href="https://moodle.bgu.ac.il/moodle/course/section.php?id=581401"
+                target="_blank"
+                rel="noopener"
+                >מדריך במודל</a
+              >
+            </details>
+            <a
+              class="action"
+              href="https://www.youtube.com/watch?v=cbBzCZ9ZxDw"
+              target="_blank"
+              rel="noopener"
+              >לסרטון של מרצים מאב״ג ↗</a
+            >
+          </div>
+        </article>
+        <article data-cat="studio">
+          <div class="art" aria-hidden="true">▷ ◉</div>
+          <div class="content">
+            <small class="tag">הפקת תוכן</small>
+            <h2>אולפן הטלוויזיה BGSTUDIO</h2>
+            <p>מרחב צילום מתקדם להפקת תוכני וידאו אקדמיים לסגל האוניברסיטה.</p>
+            <details>
+              <summary>מה אפשר להפיק באולפן?</summary>
+              <p>
+                תכנים פדגוגיים, סרטוני הסברה ותוצרים נוספים. פרטי הפנייה לצוות
+                מופיעים בניוזלטר המקורי.
+              </p>
+            </details>
+            <a
+              class="action"
+              href="https://www.youtube.com/watch?v=HFjrwi6dtcQ"
+              target="_blank"
+              rel="noopener"
+              >הכירו את האולפן ↗</a
+            >
+          </div>
+        </article>
+      </section>
+      <p id="empty" hidden>לא נמצאו פריטים מתאימים. נסו חיפוש אחר.</p>
+    </main>
+    <footer>
+      <button id="large" aria-pressed="false">הגדלת כתב</button>
+      <button id="contrast" aria-pressed="false">ניגודיות גבוהה</button>
+      <p>
+        <a
+          href="https://members.smoove.io/view.ashx?message=h55801832O97034088O249303O97065327&amp;r=1009"
+          >הניוזלטר המקורי</a
+        >
+        · <a href="https://teachingcenter.bgu.ac.il/">אתר היחידה</a>
+      </p>
+    </footer>
+    <script>
+      let cat = "all";
+      const s = document.querySelector("#search"),
+        cards = [...document.querySelectorAll("article")];
+      function update() {
+        let n = 0;
+        cards.forEach((a) => {
+          const show =
+            (cat === "all" || a.dataset.cat === cat) &&
+            a.textContent.toLowerCase().includes(s.value.trim().toLowerCase());
+          a.hidden = !show;
+          if (show) n++;
+        });
+        document.querySelector("#count").textContent = n + " פריטים";
+        document.querySelector("#empty").hidden = n !== 0;
+      }
+      document.querySelectorAll("[data-filter]").forEach(
+        (b) =>
+          (b.onclick = () => {
+            cat = b.dataset.filter;
+            document
+              .querySelectorAll("[data-filter]")
+              .forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+            update();
+          }),
+      );
+      s.addEventListener("input", update);
+      ["large", "contrast"].forEach(
+        (k) =>
+          (document.getElementById(k).onclick = (e) =>
+            e.target.setAttribute(
+              "aria-pressed",
+              String(document.body.classList.toggle(k)),
+            )),
+      );
+      update();
+    </script>
+  </body>
+</html>
